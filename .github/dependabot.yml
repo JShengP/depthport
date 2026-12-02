@@ -42,9 +42,9 @@ updates:
         versions: ['>=0.6']
       - dependency-name: trimesh
         versions: ['>=5']
-      # Plyfile 1.1.5+ requires NumPy 2, incompatible with the DA3 profile.
+      # plyfile 1.1.4 requires NumPy 2, incompatible with the DA3 profile.
       - dependency-name: plyfile
-        versions: ['>=1.1.5']
+        versions: ['>=1.1.4']
       # Keep the optional Python 3.10 recipe until its minimum is reviewed.
       - dependency-name: imageio
         versions: ['>=2.38']
