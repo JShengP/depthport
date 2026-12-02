@@ -17,11 +17,11 @@ open3d>=0.20.0,<1
 pycolmap>=4.2.1,<5
 # plyfile 1.1.4 requires NumPy >=2; keep its NumPy 1-compatible release.
 plyfile>=1.1.3,<1.1.4
-pillow-heif>=1.8.1,<2
-imageio>=2.34,<3
-imageio-ffmpeg>=0.6.0,<1
+pillow-heif>=1.9.0,<2
+imageio>=2.37.4,<3
+imageio-ffmpeg>=0.8.2,<1
 moviepy==1.0.3
 requests>=2.34.2,<3
 typer>=0.27.3,<1
 tqdm>=4.70.1,<5
-matplotlib>=3.8,<4
+matplotlib>=3.10.9,<4
